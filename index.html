@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./index.css" rel="stylesheet" type="text/css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Moderustic:wght@300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- i created a division class called wrap for all of the code of my html to easily access it -->
+  <div class="wrap">
+    <!-- I created a menu bar class for mobile devices view so that the navigations are hidden and when u click the burger icon, the navigation will show up -->
+    <div class="menu-bar">
+      <div class="menu-bar-container">
+        <div class="menu-bar-top-container">
+          <i class="fa-solid fa-x" onclick="menuclose()"></i>
+        </div>
+        <div class="menu-bar-item">
+            <!-- This button elements is the button links inside the navigation bar for mobile devices -->
+          <button onclick="menuclose()"><a href="#biography">Biography</a></button>
+          <button onclick="menuclose()"><a href="#interest">Interest</a></button>
+          <button onclick="menuclose()"><a href="#achievement">Achievement</a></button>
+        </div>
+      </div>
+    </div>
+    <!-- I created a division class called top which is the navigation bar container for desktop users -->
+    <div class="top">
+      <div class="top-container">
+        <div class="top-content">
+          <div class="top-left-container">
+            <h1><a href="#">Portfolio</a></h1>
+          </div>
+          <div class="top-right-container">
+            <ul>
+                <!-- This is another button elements inside the list items, this is the button links for desktop users -->
+              <li><button><a href="#biography">Biography</a></button></li>
+              <li><button><a href="#interest">Interest</a></button></li>
+              <li><button><a href="#achievement">Achievements</a></button></li>
+              <i class="fa-solid fa-bars burger" onclick="menubar()"></i>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- I created a division class called content so that i know where all the contents are in -->
+    <div class="content">
+      <div class="background-introduction"></div>
+      <div class="introduction">
+        <div class="introduction-left-container">
+          <img src="https://scontent.fmnl8-6.fna.fbcdn.net/v/t1.15752-9/459069140_842527251360791_7871562157850335107_n.jpg?stp=dst-jpg_s2048x2048&_nc_cat=100&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeG-F6eHiL6SONJaSnXvQEaQU6wb1Df7gTRTrBvUN_uBNM6j_jl-Rb6yDdqQ85gqyez9l9aH1fBEM_jgzoDPJWux&_nc_ohc=8-pal-rB1p8Q7kNvgHVR0Nx&_nc_ht=scontent.fmnl8-6.fna&_nc_gid=ACi81ykA2nj4d4E-mwkj4Jo&oh=03_Q7cD1QGW8P4kuJcGQWBoOfi_M2tL6nnZ-W4iWf9uU6qo8s8VYA&oe=670D0F9E" alt="Profile-Picture">
+          <h1>Mathieu Salas</h1>
+          <h4>Student</h4>
+        </div>
+        <div class="introduction-right-container">
+          <h1>My Name is Mathieu Lyxander Hilbay Salas, I'm 16yrs old, I'm learning java for back end right now and i kinda know the basics and some advance on html, css but on javascript, I only know the basic fundamentals for it.</h1>
+        </div>
+      </div>
+      <section id="biography">
+        <div class="bio-content">
+          <div class="bio-left-container">
+            <p>I live in tondo manila and grew up with my cousins and close relatives, I graduated Elementary at Teodoro Yangco Elementary School and I graduated my highschool at Manila Cathedral School. My hobbies are doing websites when bored, playing games and watching series or movies like prison break and stranger things. I experienced a contest outside the school, last year i battled with the schools around the philippies and only placed as finalist at de la salle, but this year early january i placed 5th among the schools around philippines and it was held at lyceum philippines university at intramuros along with other competitors from manila cathedral school and with our coaches. I think what makes me unique is learning the basic fundamentals of html when i was grade 4 and my cousin is teaching me how the structure works.</p>
+          </div>
+          <div class="bio-right-container">
+            <h1>Education</h1><br>
+            <ul>
+              <li>Manila Cathedral School - Senior High School</li><br>
+              <li>Manila Cathedral School - Junior High School</li><br>
+              <li>Teodoro Yangco Elementary School - Elementary</li><br>
+              <li>Five J - Kindergarten</li>
+            </ul>
+          </div>
+        </div>
+        <div class="background-biography"></div>
+      </section>
+      <section id="interest">
+        <div class="interest-container">
+          <div class="interest-content">
+            <p>I really like coding and programming, I think I'll choose coding with small income over some drag and drop block of codes with high income, I really enjoying coding because it makes me feel so good and I want to create a basic apps for the philippines to change the traffic system cause i know that the government isn't prioritizing the traffic system around the philippines. </p>
+          </div>
+        </div>
+        <div class="background-interest"></div>
+      </section>
+      <section id="achievement">
+        <div class="achievement-container">
+          <div class="achievement-content">
+            <div class="aside-left">
+              <div class="aside-left-container">
+                <img src="https://scontent.fmnl8-3.fna.fbcdn.net/v/t1.15752-9/457799857_1033767601601330_5362008657012044668_n.jpg?stp=dst-jpg_s2048x2048&_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeGCNxWZ9agiYUMt24WDtkzv0Rew3fVDriHRF7Dd9UOuIbcsZtKoAI_hueLMaiGoMHn6K7-t-BXw37geag_odY5t&_nc_ohc=WQjswNtLp94Q7kNvgElTp1Y&_nc_ht=scontent.fmnl8-3.fna&_nc_gid=ACi81ykA2nj4d4E-mwkj4Jo&oh=03_Q7cD1QHc59DoQe6yK4OLTN0BIkx2WnSu4wJx7JbkLMqSw6BGZg&oe=670D28BA" alt="LaSalle-School">
+                <p class="school-name">De La Salle University</p>
+                <p class="contest-top">4th Place Overall Philippines</p>
+                <p class="contest-category">Web Design and Programming Category</p>
+              </div>
+            </div>
+            <div class="aside-right">
+              <div class="aside-right-container">
+                <img src="https://scontent.fmnl8-3.fna.fbcdn.net/v/t1.15752-9/457799857_1033767601601330_5362008657012044668_n.jpg?stp=dst-jpg_s2048x2048&_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeGCNxWZ9agiYUMt24WDtkzv0Rew3fVDriHRF7Dd9UOuIbcsZtKoAI_hueLMaiGoMHn6K7-t-BXw37geag_odY5t&_nc_ohc=WQjswNtLp94Q7kNvgElTp1Y&_nc_ht=scontent.fmnl8-3.fna&_nc_gid=ACi81ykA2nj4d4E-mwkj4Jo&oh=03_Q7cD1QHc59DoQe6yK4OLTN0BIkx2WnSu4wJx7JbkLMqSw6BGZg&oe=670D28BA" alt="Lyceum-School">
+                <p class="school-name">Lyceum of the Philippines University</p>
+                <p class="contest-top">5th Place Overall Philippines</p>
+                <p class="contest-category">Web Design and Programming Category</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="background-achievement"></div>
+      </section>
+    </div>
+    <footer>
+      <div class="socials">
+        <div class="social-icon-container">
+          <ul>
+            <li><h1>Socials</h1></li>
+            <div class="icons-container">
+              <li><a href="https://www.facebook.com/mathieu.salas.564/"><img src="https://cdn-icons-png.freepik.com/256/15707/15707884.png?semt=ais_hybrid" alt="Facebook-Icon"></a></li> 
+              <li><a href="https://www.instagram.com/matchuuuu____/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/2048px-Instagram_icon.png" alt="Instagram-Icon"></a></li> 
+            </div>
+          </ul>
+        </div>
+      </div>
+      <div class="contact">
+        <div class="contact-container">
+          <div class="contact-input-container">
+              <!--  I used here a button with "mailto" function to directly go at my gmail account -->
+            <button><a href="mailto:mathieulyxander04@gmail.com?cc=mathieulyxander04@gmail.com&bcc=mathieulyxander04@gmail.com&subject=Concern%20&body=" target="_top">Submit</a></button>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- This division, i named it footer because i love using divisions instead of semantic togs even though i know that the semantic tag will help me to build a structure with footer -->
+    <div class="footer-responsive">
+      <div class="footer-responsive-icon">
+        <ul>
+          <li><h1>Socials</h1></li>
+          <div class="footer-responsive-icon-container">
+            <li><a href="https://www.facebook.com/mathieu.salas.564/" target="_blank"><img src="https://cdn-icons-png.freepik.com/256/15707/15707884.png?semt=ais_hybrid" alt="Facebook-Icon"></a></li> 
+            <li><a href="https://www.instagram.com/matchuuuu____/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/2048px-Instagram_icon.png" alt="Instagram_icon"></a></li> 
+            <li><a class="responsive-email" href="mailto:mathieulyxander04@gmail.com?cc=mathieulyxander04@gmail.com&bcc=mathieulyxander04@gmail.com&subject=Concern%20&body=" target="_top">Email Me</a></li>
+          </div>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+<script src="./index.js"></script>
+<!-- I used fontawesome to import icons in my navbar -->
+<script src="https://kit.fontawesome.com/09d273cccc.js" crossorigin="anonymous"></script>
+</html>
